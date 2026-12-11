@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>プライバシーポリシー | 知の糧 動画アップローダー</title><link rel="stylesheet" href="style.css"></head>
+<body><header><a class="brand" href="index.html">知の糧</a><nav aria-label="ページ"><a href="index.html">アプリについて</a><a href="privacy.html" aria-current="page">プライバシーポリシー</a><a href="terms.html">利用について</a></nav></header>
+<main><h1>プライバシーポリシー</h1><p>「知の糧 動画アップローダー」は、運営者 osabisi 本人の動画制作と非公開アップロードに使用するアプリです。このページでは、アプリが扱うデータとその用途を説明します。</p>
+<h2>GoogleとYouTubeから取得する情報</h2><ul><li>OAuthの接続に必要なアクセストークンと更新トークン。</li><li>本人のチャンネルであることを照合するためのチャンネルIDとチャンネル情報。</li><li>本アプリで投稿した動画のID、公開設定、処理状況、字幕の情報。</li></ul>
+<p>Googleアカウントのパスワードは取得・保存しません。</p>
+<h2>要求する権限と、実際の利用範囲</h2><p>字幕の登録を含む処理のため、<code>youtube.force-ssl</code> の権限を要求します。Googleの同意画面では、動画・評価・コメント・字幕の表示、編集、削除を含む権限として説明されます。</p>
+<p>本アプリの処理は、チャンネルの照合、新しい動画の非公開アップロード、サムネイルと字幕の登録、投稿状態と既存字幕の確認に使用します。コメントや評価を取得して記事へ自動反映したり、既存動画やコメントを削除したりする処理は実装していません。</p>
+<h2>制作データの利用</h2><p>取得した記事は台本・画面・字幕・動画の制作に利用します。記事と台本は、既存のChatGPTとGitHubの接続を使用して扱います。Googleから取得した認証情報は、記事編集タスクへ渡しません。</p>
+<h2>保存場所と保存期間</h2><ul><li>認証情報は運営者のPCのGit管理対象外のファイルと、専用の非公開リポジトリのGitHub Actions Secretに保存します。通常のソースコードや確認用成果物には含めません。</li><li>記事、台本、処理の記録、動画ID・字幕IDは専用の非公開リポジトリに保存します。アップロード再開用のURLは更新トークンに基づく鍵で暗号化して保存します。</li><li>生成した動画・字幕などのGitHub Actions確認用成果物は7日間保持します。手元に保存した制作物は、運営者が削除するまで保持します。</li><li>YouTubeへ送信した動画と字幕は、運営者がYouTubeで削除するまで保存されます。</li><li>非公開リポジトリの制作データや処理記録は、運営者が削除するまで保持します。Gitの履歴に残った情報の消去には、履歴を含む別途の削除操作が必要です。</li></ul>
+<h2>外部サービスへの送信</h2><p>Google・YouTubeには認可リクエスト、動画、タイトル・概要、字幕、サムネイルと状態確認リクエストを送信します。GitHubは非公開リポジトリ、暗号化されたSecret、クラウド実行と成果物保管に使用します。これらのサービスには各サービスの規約とプライバシーポリシーが適用されます。</p>
+<p>Googleから取得したユーザーデータを、広告、販売、AIモデルの学習のために利用しません。本アプリによるGoogleユーザーデータの利用・転送は、<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>のLimited Useの要件に従います。</p>
+<h2>接続の解除と情報の削除</h2><p><a href="https://myaccount.google.com/connections">Googleアカウントの接続管理</a>で本アプリのアクセスを取り消せます。これにより新しいAPIアクセスを止められますが、すでに保存した制作物やYouTube動画は自動では削除されません。</p>
+<p>保存情報を削除する場合、運営者がローカル認証ファイル、GitHub Actions Secret、制作データ・履歴・成果物を削除し、必要に応じてYouTube Studioから動画・字幕を削除します。削除に関する問い合わせ先は、Googleの同意画面に表示されるユーザーサポートメールです。</p>
+<h2>この説明ページの閲覧</h2><p>このページには広告、アクセス解析、独自のCookie、問い合わせフォームを設置しません。ホスティングサービスのGitHub Pagesは、セキュリティ目的で閲覧者のIPアドレスを記録します。詳しくは<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHubのプライバシーに関する声明</a>をご覧ください。</p>
+<h2>更新</h2><p>取り扱う情報や利用目的が変わる場合は、このページを更新し、追加の認可が必要な場合は本人が確認します。</p><p class="muted">更新日：2026年12月11日</p></main><footer>知の糧 動画アップローダー · 運営 osabisi</footer></body></html>
+
