@@ -1,0 +1,20 @@
+:root { color-scheme: light; font-family: system-ui, "Yu Gothic", sans-serif; color: #263b38; background: #f5f3ec; }
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.85; }
+main, header, footer { width: min(760px, calc(100% - 40px)); margin: auto; }
+header { padding: 40px 0 24px; border-bottom: 1px solid #d6ddd5; }
+.brand { color: #355c50; font-size: 15px; letter-spacing: .12em; text-decoration: none; font-weight: 700; }
+nav { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 18px; font-size: 14px; }
+a { color: #245a49; text-underline-offset: .2em; }
+main { padding: 36px 0 48px; }
+h1 { font-family: "Yu Mincho", serif; font-size: clamp(25px, 5vw, 36px); line-height: 1.5; margin: 0 0 20px; }
+h2 { font-size: 19px; margin-top: 34px; line-height: 1.6; }
+p, li { font-size: 16px; }
+ul, ol { padding-left: 1.5em; }
+li { margin: 8px 0; }
+.lead { font-size: 19px; }
+.note { padding: 20px 24px; background: #e9eee5; border-left: 3px solid #638575; border-radius: 3px; }
+.muted, footer { font-size: 13px; color: #586d64; }
+footer { padding: 24px 0 40px; border-top: 1px solid #d6ddd5; }
+code { overflow-wrap: anywhere; }
+
